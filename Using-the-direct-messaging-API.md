@@ -1,14 +1,14 @@
 ## Table of contents
 
-- [1. Your inbox](https://github.com/stanvanrooy/instauto/wiki/Using-the-direct-messaging-API/_edit#1-your-inbox-example)
-- [2. Threads](https://github.com/stanvanrooy/instauto/wiki/Using-the-direct-messaging-API/_edit#2-threads-example)
-- [3. Sending direct items](https://github.com/stanvanrooy/instauto/wiki/Using-the-direct-messaging-API/_edit#3-sending-direct-items)
-  * [3.1 Messages](https://github.com/stanvanrooy/instauto/wiki/Using-the-direct-messaging-API/_edit#31-messages-example)
-  * [3.2 Link](https://github.com/stanvanrooy/instauto/wiki/Using-the-direct-messaging-API/_edit#32-link-example)
-  * [3.3 Profile](https://github.com/stanvanrooy/instauto/wiki/Using-the-direct-messaging-API/_edit#33-profile-example)
-  * [3.4 Media](https://github.com/stanvanrooy/instauto/wiki/Using-the-direct-messaging-API/_edit#34-media-example)
-  * [3.5 Photo](https://github.com/stanvanrooy/instauto/wiki/Using-the-direct-messaging-API/_edit#35-photo-example)
-  * [3.6 Video](https://github.com/stanvanrooy/instauto/wiki/Using-the-direct-messaging-API/_edit#35-photo)
+- [1. Your inbox](https://github.com/stanvanrooy/instauto/wiki/Using-the-direct-messaging-API#1-your-inbox-example)
+- [2. Threads](https://github.com/stanvanrooy/instauto/wiki/Using-the-direct-messaging-API#2-threads-example)
+- [3. Sending direct items](https://github.com/stanvanrooy/instauto/wiki/Using-the-direct-messaging-API#3-sending-direct-items)
+  * [3.1 Messages](https://github.com/stanvanrooy/instauto/wiki/Using-the-direct-messaging-API#31-messages-example)
+  * [3.2 Link](https://github.com/stanvanrooy/instauto/wiki/Using-the-direct-messaging-API#32-link-example)
+  * [3.3 Profile](https://github.com/stanvanrooy/instauto/wiki/Using-the-direct-messaging-API#33-profile-example)
+  * [3.4 Media](https://github.com/stanvanrooy/instauto/wiki/Using-the-direct-messaging-API#34-media-example)
+  * [3.5 Photo](https://github.com/stanvanrooy/instauto/wiki/Using-the-direct-messaging-API#35-photo-example)
+  * [3.6 Video](https://github.com/stanvanrooy/instauto/wiki/Using-the-direct-messaging-API#35-photo)
 
 
 
