@@ -1,12 +1,24 @@
-For all examples, you will need to set up an ApiClient.
+## Table of contents
 
-### 1. Getting your inbox ([example](https://github.com/stanvanrooy/instauto/blob/master/examples/direct/direct_thread.py))
+- [1. Your inbox](https://github.com/stanvanrooy/instauto/wiki/Using-the-direct-messaging-API/_edit#1-your-inbox-example)
+- [2. Threads](https://github.com/stanvanrooy/instauto/wiki/Using-the-direct-messaging-API/_edit#2-threads-example)
+- [3. Sending direct items](https://github.com/stanvanrooy/instauto/wiki/Using-the-direct-messaging-API/_edit#3-sending-direct-items)
+  * [3.1 Messages](https://github.com/stanvanrooy/instauto/wiki/Using-the-direct-messaging-API/_edit#31-messages-example)
+  * [3.2 Link](https://github.com/stanvanrooy/instauto/wiki/Using-the-direct-messaging-API/_edit#32-link-example)
+  * [3.3 Profile](https://github.com/stanvanrooy/instauto/wiki/Using-the-direct-messaging-API/_edit#33-profile-example)
+  * [3.4 Media](https://github.com/stanvanrooy/instauto/wiki/Using-the-direct-messaging-API/_edit#34-media-example)
+  * [3.5 Photo](https://github.com/stanvanrooy/instauto/wiki/Using-the-direct-messaging-API/_edit#35-photo-example)
+  * [3.6 Video](https://github.com/stanvanrooy/instauto/wiki/Using-the-direct-messaging-API/_edit#35-photo)
+
+
+
+### 1. Your inbox ([example](https://github.com/stanvanrooy/instauto/blob/master/examples/direct/direct_thread.py))
 
 Pagination is not yet implemented, see #116 for reference. The current implementation will return the (20) most recent threads.
 
 Retrieving the inbox will give you useful information and metadata about your direct inbox, but the most useful data from this response is likely to be the threads - this is a list containing a thread(chat) with information about users in the thread, the last sent item in the chat and other metadata.
 
-The `ApiClient` has an attribute called `inbox`. This points to a class called `Inbox`, which contains all information. The attribute will be initialized as `None` and can be filled by calling `client.direct_update_inbox`.
+The ApiClient has an attribute called inbox. This points to a class called Inbox, which contains all information. The attribute will be initialized as None and can be filled by calling client.direct_update_inbox.
 
 ### 2. Threads ([example](https://github.com/stanvanrooy/instauto/blob/master/examples/direct/direct_thread.py))
 
@@ -60,7 +72,7 @@ profile_id = "34567890" # user id of profile you are sharing
 ps = dr.ProfileShare(profile_id, recipients=[[rec1], [rec2]])
 client.direct_send(ps)
 ```
-#### 3.4 Media Share ([example](https://github.com/stanvanrooy/instauto/blob/master/examples/direct/direct_share.py))
+#### 3.4 Media ([example](https://github.com/stanvanrooy/instauto/blob/master/examples/direct/direct_share.py))
 
 ```python
 rec1 = "12345678" # user id of recipient 1
@@ -71,7 +83,7 @@ ms = dr.MediaShare(media_id, recipients=[[rec1], [rec2, rec3]])
 client.direct_send(ms)
 ```
 
-#### 3.5 Photo Share ([example](https://github.com/stanvanrooy/instauto/blob/master/examples/direct/direct_photo.py))
+#### 3.5 Photo ([example](https://github.com/stanvanrooy/instauto/blob/master/examples/direct/direct_photo.py))
 
 To share a photo we first have to upload it:
 
