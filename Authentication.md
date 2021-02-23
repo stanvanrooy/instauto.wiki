@@ -1,6 +1,9 @@
 ## Table of contents
 
-- [1.](https://github.com/stanvanrooy/instauto/wiki/Authentication#1)
+- [1. Simple authentication](https://github.com/stanvanrooy/instauto/wiki/Authentication#1-simple-authentication)
+- [1.1 Challenge](https://github.com/stanvanrooy/instauto/wiki/Authentication#11-challenge)
+- [1.2 2FA ](https://github.com/stanvanrooy/instauto/wiki/Authentication#12-2fa)
+
 
 
 ### 1. Simple authentication
