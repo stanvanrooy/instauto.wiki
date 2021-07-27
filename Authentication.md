@@ -13,7 +13,7 @@ If you want to login through Instauto, you need to construct the `ApiClient` wit
 from instauto.api.client import ApiClient
 
 client = ApiClient(username='your_username', password='your_password')
-client.login()
+client.log_in()
 ```
 
 ### 1.1 Challenge
